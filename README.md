@@ -1,5 +1,6 @@
 # GG4257 - Creating Sustainable Cities with Spatial Data Science
 
+## Can crime in central Birmingham be explained by busyness alone?
 
 # Independent Research Project
 
