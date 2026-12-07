@@ -2,7 +2,7 @@
 
 ## Can crime in central Birmingham be explained by busyness alone?
 
-# Independent Research Project
+### Independent Research Project
 
 
 
