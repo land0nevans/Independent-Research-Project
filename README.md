@@ -8,7 +8,7 @@
 
 
 
-This is a Repository that includes the material required for my Independent Research Project of the module GG4257 - Urban Analytics: A Toolkit for Sustainable Urban Development at the University of St Andrews, SGSD. 2024.
+This is a Repository that includes the material required for my Independent Research Project of the module GG4257 - Urban Analytics: A Toolkit for Sustainable Urban Development at the University of St Andrews, SGSD. 2026.
 
 
 
@@ -31,7 +31,7 @@ This is a Repository that includes the material required for my Independent Rese
 
 * [Main analysis + output code](IRP_main.ipynb)
 
-* [Output images](\outputs)
+* [Output images](outputs/)
 
 * [Written report](IRP_220016532.pdf)
 
